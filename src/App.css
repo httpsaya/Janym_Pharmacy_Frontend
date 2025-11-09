@@ -1,0 +1,117 @@
+#root{
+  font-size: 1.2rem;
+  width: 100%;
+  height: 100%; /* чтобы высота тоже была во весь экран */
+  align-items: center;
+}
+/* Heading */
+.heads {
+  display: flex;
+  position: fixed;
+  width: 100%;
+  border: 1.5px solid gray;
+  padding-left: 7rem;
+  align-items: center;
+  height: 5rem;
+
+}
+.logo{
+  position: absolute;
+  left: 4.5rem;
+  bottom: 1.3rem;
+}
+.heads2{
+    margin-left: 3.2rem;
+  }
+.heads a{
+  color: black;
+  text-decoration: none;
+  padding-left: 2rem;
+  transition: color 0.5s;
+}
+.heads a:hover{
+  transition: color 0.5s;
+  color: rgb(193, 192, 192);
+}
+.btn{
+  margin-left: 55rem;
+  font-size: 2rem;
+  background-color: white;
+  border-radius: 20%;
+  transition: background-color 0.3s;
+}
+.btn:hover{
+  background-color: rgb(193, 192, 192);
+  transition: background-color 0.2s;
+
+}
+
+/* Main */
+.main{
+  width: 100%;
+  min-height: 100vh; 
+  background-color: rgb(245, 242, 242);
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+}
+.main2{
+  height: 30rem;
+  width: 35rem;
+  border-radius: 10%;
+  box-shadow: 0 0 20px;
+  margin-right: 10rem;
+}
+.image{
+  height: 100%;
+  width: 100%;
+  border-radius: 10%;
+  box-shadow: 0 0 20px;
+  margin-right: 10rem;
+}
+.main1{
+  width: 35rem;
+  margin: 0 0 0 8rem;
+}
+.main1 h1{
+  padding-bottom: 2rem;
+  font-size: 3rem;
+}
+.buttons{
+  justify-content: space-between;
+  display: flex;
+  width: 17rem;
+  margin-top: 1rem;
+}
+.btn1{
+  border-radius: 10px;
+  font-size: 1.3rem;
+  background-color: black;
+  padding: 4px;
+  border: 1.5px solid rgb(0, 0, 0);
+  transition: background-color 0.5s;
+}
+.btn1:hover{
+  background-color: rgb(35, 35, 35);
+  transition: background-color 0.2s;
+}
+.btn2{
+  border-radius: 10px;
+  font-size: 1.3rem;
+  padding: 4px;
+  border: 1.5px solid gray;
+  transition: background-color 0.5s;
+}
+.btn2:hover{
+  background-color: rgb(193, 192, 192);
+  transition: background-color 0.2s;
+}
+.btn1 a{
+  text-decoration: none;
+  color: white;
+}
+.btn2 a{
+  text-decoration: none;
+  color: black;
+}
+

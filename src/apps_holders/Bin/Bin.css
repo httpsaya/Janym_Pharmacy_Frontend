@@ -1,0 +1,82 @@
+/* Basket container */
+.bin {
+    background-color: white;
+    position: fixed; 
+    align-items: center;
+    border-radius: 30px;
+    width: 35rem;
+    height: 30rem;
+    transform: translateY(-20px);
+    border: 2px solid rgb(193, 190, 190);
+    box-shadow: 0 0 20px rgb(193, 190, 190);
+    right: 0;             
+    margin-right: 10rem;
+    transition: 1s;
+}
+input{
+    margin-right: 2rem;
+}
+/* Basket title */
+.basket {
+    font-weight: 630;
+    font-size: 2rem;
+    position: absolute;
+    margin: 1rem 0 0 2.5rem;
+}
+
+/* Close button */
+.close {
+    position: absolute;
+    z-index: 1000;
+    font-size: 1.5rem;
+    right: auto;
+    margin: 1.5rem 0 0 30rem;
+    transition: 1s;
+}
+.no{
+    font-size: 14px;
+    left:auto;
+    margin: 1rem 0 0 2rem;
+    cursor: pointer;
+}
+.no:hover{
+    color: gray;
+}
+/* Order input container */
+.order_bin1 {
+    gap: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 8rem;
+}
+#order-ordernow{
+    margin: 1.5rem 0 0 2.2rem;
+}
+/* Order label */
+.order_text {
+    font-size: 1.5rem;
+    text-align: left;
+    margin-left: 2rem;
+    background: none;
+    align-items: center;
+}
+
+/* Required field asterisk */
+.required {
+    color: red;
+}
+
+/* Textarea */
+textarea {
+    all: unset; 
+    width: 9rem;
+    right: auto;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+/* Horizontal line */
+.liniya {
+    margin: 20rem 0 0 5rem;
+    width: 31rem;
+}
